@@ -52,3 +52,10 @@ __pycache__/
 *.env
 .venv/
 venv/
+venv/
+__pycache__/
+.env
+*.pyc
+__pycache__/
+.env
+*.pyc
