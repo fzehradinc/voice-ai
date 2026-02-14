@@ -1,0 +1,22 @@
+INFO:livekit:livekit_ffi::server:139:livekit_ffi::server - initializing ffi server v0.12.44
+INFO:livekit:livekit_ffi::cabi:50:livekit_ffi::cabi - initializing ffi server v0.12.44
+DEBUG:asyncio:Using proactor: IocpProactor
+    22:06:16.993 DEBUGà asyncio            Using proactor: IocpProactor  
+DEV:livekit.agents:Watching C:\Users\Kullan²c²\Desktop\voice
+    22:06:17.000 DEV  à livekit.agents     Watching                            
+                                           C:\Users\Kullan²c²\Desktop\voice    
+INFO:livekit:livekit_ffi::server:139:livekit_ffi::server - initializing ffi server v0.12.44
+INFO:livekit:livekit_ffi::cabi:50:livekit_ffi::cabi - initializing ffi server v0.12.44
+DEBUG:asyncio:Using proactor: IocpProactor
+    22:06:18.667 DEBUGà asyncio            Using proactor: IocpProactor  
+INFO:livekit.agents:starting worker
+    22:06:18.677 INFO à livekit.agents     starting worker  
+                                         {"version": "1.4.1", "rtc-version": 
+"1.0.25"}
+INFO:livekit.agents:HTTP server listening on :51050
+    22:06:18.680 INFO à livekit.agents     HTTP server listening on :51050  
+INFO:livekit.agents:registered worker
+    22:06:19.110 INFO à livekit.agents     registered worker  
+                                         {"agent_name": "", "id": 
+"AW_x224xoVzmmxP", "url": "wss://winner-s6jun5nl.livekit.cloud", "region": 
+"Israel", "protocol": 16}
